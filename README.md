@@ -171,7 +171,3 @@ AWS & DevOps Enthusiast
 GitHub: https://github.com/omghule14
 
 ---
-
-# 📄 License
-
-This project is licensed under the MIT License.
